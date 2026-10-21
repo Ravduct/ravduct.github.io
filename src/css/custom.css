@@ -207,3 +207,23 @@ details {
     background-color: #2940be3b;
 }
 
+.blogs_grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1rem;
+}
+
+.blogs_card {
+    display: flex;
+    gap: 1rem;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 1rem;
+    box-sizing: border-box;
+    overflow: hidden;
+    text-decoration: none;
+    color: inherit;
+
+    border: 1px solid rgba(255, 255, 255, 0.377);
+    background-color: #2940be3b;
+}
